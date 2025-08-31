@@ -1,0 +1,1 @@
+A program that console logs numbers from 1 to n, where n is passed as an argument. But for multiples of three it prints fizz instead of number and for multiples of 5 it prints buzz. And in case a number is multiple of both it prints fizzbuzz.
